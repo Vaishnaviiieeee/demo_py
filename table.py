@@ -1,0 +1,1 @@
+# WAF which acceptes the number and displays the table of that number
