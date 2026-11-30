@@ -13,19 +13,53 @@
 # print(s1.name)
 # print(s1.rollno)
 
-class student:
-    def __init__ (self, name, rollno, marks,course):
+# class student:
+#     def __init__ (self, name, rollno, marks,course):
+#         self.name = name
+#         self.rollno = rollno
+#         self.marks = marks
+#         self.course = course
+
+#     def display(self):
+#         print("Student name:", self.name)
+#         print("Student roll number:", self.rollno)
+#         print("Student marks:", self.marks)
+#         print("Student Course:", self.course)
+
+# s1 = student("Vaishnavi", 84,90,"MCA")
+
+# s1.display()
+
+# class Employee:
+
+#     def __init__(self,name, ID, salary):
+#         self.name = name
+#         self.ID = ID
+#         self.salary = salary
+
+#     def display(self):
+#         print("Employee name:",self.name)    
+#         print("Employee ID:",self.ID)    
+#         print("Employee salary:",self.salary)    
+
+# e1 = Employee("Rahul",101,2500)
+
+# e1.display()
+
+class Employee:
+
+    def set_details(self, name, ID, salary):
         self.name = name
-        self.rollno = rollno
-        self.marks = marks
-        self.course = course
+        self.ID = ID
+        self.salary = salary
 
     def display(self):
-        print("Student name:", self.name)
-        print("Student roll number:", self.rollno)
-        print("Student marks:", self.marks)
-        print("Student Course:", self.course)
+        print("Employee name:",self.name)    
+        print("Employee ID:",self.ID)    
+        print("Employee salary:",self.salary)    
 
-s1 = student("Vaishnavi", 84,90,"MCA")
+e1 = Employee()
 
-s1.display()
+e1.set_details("Rahul", 101, 25000)
+
+e1.display()
