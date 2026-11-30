@@ -113,11 +113,30 @@
 # s1.set_name("Vaishnavi")
 # print(s1.get_name())
 
-class Student:
-    def set_name(self,name):
-        self.name = name
-    def get_name(self):
-        return self.name
-s1=Student()
-s1.set_name("Vaishnavi")
-print(s1.get_name())       
+# class Student:
+#     def set_name(self,name):
+#         self.name = name
+#     def get_name(self):
+#         return self.name
+# s1=Student()
+# s1.set_name("Vaishnavi")
+# print(s1.get_name())       
+
+class Bank:
+    def __init__(self):
+        self.__balance = 10000
+
+    def withdraw(self,amount):
+        if amount <= self.__balance:
+            self.balance = self.__balance-self.amount
+            print("MONEY WITHDRAWN") 
+
+        else:
+            print("Insufficient amount")
+
+    def show_balance(Self):
+        print("Balance:", Self.__balance)        
+
+b1=Bank()
+b1.withdraw(2000)
+b1.show_balance()                   
