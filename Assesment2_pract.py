@@ -64,18 +64,38 @@
 
 # e1.display()
 
-class Student:
+# class Student:
 
-    def set_details(self, name, age):
-        self.name = name
-        self.age = age
+#     def set_details(self, name, age):
+#         self.name = name
+#         self.age = age
+
+#     def display(self):
+#         print("Name:",self.name)
+#         print("Age:",self.age)
+
+# s1 = Student()
+
+# s1.set_details("Amit", 20)
+
+# s1.display()
+
+class liabrary:
+
+    def set_details(self,name,author,price):
+        self.name=name
+        self.author=author
+        self.price=price
 
     def display(self):
-        print("Name:",self.name)
-        print("Age:",self.age)
+        print("Book name:",self.name)
+        print("Author:",self.author)
+        print("Price:",self.price)
 
-s1 = Student()
+b1 = liabrary()
+b1.set_details("Python Basics","Jhon",450)
+b2 = liabrary()
+b2.set_details("Java Programming","Smith",550)
 
-s1.set_details("Amit", 20)
-
-s1.display()
+b1.display()
+b2.display()
