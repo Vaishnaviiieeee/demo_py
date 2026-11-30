@@ -80,22 +80,44 @@
 
 # s1.display()
 
-class liabrary:
+# class liabrary:
 
-    def set_details(self,name,author,price):
-        self.name=name
-        self.author=author
-        self.price=price
+#     def set_details(self,name,author,price):
+#         self.name=name
+#         self.author=author
+#         self.price=price
 
-    def display(self):
-        print("Book name:",self.name)
-        print("Author:",self.author)
-        print("Price:",self.price)
+#     def display(self):
+#         print("Book name:",self.name)
+#         print("Author:",self.author)
+#         print("Price:",self.price)    
 
-b1 = liabrary()
-b1.set_details("Python Basics","Jhon",450)
-b2 = liabrary()
-b2.set_details("Java Programming","Smith",550)
+# b1 = liabrary()
+# b1.set_details("Python Basics","Jhon",450)
 
-b1.display()
-b2.display()
+# b2 = liabrary()
+# b2.set_details("Java Programming","Smith",550)
+
+# b1.display()
+# b2.display()
+
+# Setter
+# class Student:
+#     def set_name(self,name):
+#         self.name = name
+
+#     def get_name(self):
+#         return self.name    
+
+# s1 = Student()
+# s1.set_name("Vaishnavi")
+# print(s1.get_name())
+
+class Student:
+    def set_name(self,name):
+        self.name = name
+    def get_name(self):
+        return self.name
+s1=Student()
+s1.set_name("Vaishnavi")
+print(s1.get_name())       
