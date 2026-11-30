@@ -46,20 +46,36 @@
 
 # e1.display()
 
-class Employee:
+# class Employee:
 
-    def set_details(self, name, ID, salary):
+#     def set_details(self, name, ID, salary):
+#         self.name = name
+#         self.ID = ID
+#         self.salary = salary
+
+#     def display(self):
+#         print("Employee name:",self.name)    
+#         print("Employee ID:",self.ID)    
+#         print("Employee salary:",self.salary)    
+
+# e1 = Employee()
+
+# e1.set_details("Rahul", 101, 25000)
+
+# e1.display()
+
+class Student:
+
+    def set_details(self, name, age):
         self.name = name
-        self.ID = ID
-        self.salary = salary
+        self.age = age
 
     def display(self):
-        print("Employee name:",self.name)    
-        print("Employee ID:",self.ID)    
-        print("Employee salary:",self.salary)    
+        print("Name:",self.name)
+        print("Age:",self.age)
 
-e1 = Employee()
+s1 = Student()
 
-e1.set_details("Rahul", 101, 25000)
+s1.set_details("Amit", 20)
 
-e1.display()
+s1.display()
