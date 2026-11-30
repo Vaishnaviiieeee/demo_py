@@ -122,21 +122,79 @@
 # s1.set_name("Vaishnavi")
 # print(s1.get_name())       
 
-class Bank:
-    def __init__(self):
-        self.__balance = 10000
+# class Bank:
+#     def __init__(self):
+#         self.__balance = 10000
 
-    def withdraw(self,amount):
-        if amount <= self.__balance:
-            self.balance = self.__balance-self.amount
-            print("MONEY WITHDRAWN") 
+#     def withdraw(self,amount):
+#         if amount <= self.__balance:
+#             self.balance = self.__balance-self.amount
+#             print("MONEY WITHDRAWN") 
 
-        else:
-            print("Insufficient amount")
+#         else:
+#             print("Insufficient amount")
 
-    def show_balance(Self):
-        print("Balance:", Self.__balance)        
+#     def show_balance(Self):
+#         print("Balance:", Self.__balance)        
 
-b1=Bank()
-b1.withdraw(2000)
-b1.show_balance()                   
+# b1=Bank()
+# b1.withdraw(2000)
+# b1.show_balance()                   
+
+# class Student:
+#     def __init__(self):
+#         print("Object created")
+
+#     def __del__(Self):
+#         print("Object deleted")
+# s1=Student()
+# del s1            
+
+# class Employee:
+#     def __init__(self,name,ID,Salary):
+#         self.name=name
+#         self.ID=ID
+#         self.salary= Salary
+
+#     def display(self):
+#         print("Employee name:",self.name)
+#         print("Employee ID:",self.ID)
+#         print("Employee Salary:",self.Salary)
+# e1=Employee("Name",0,2889)
+
+# class Person:
+#     def show_name(self):
+#         print("MY name is vaishnavi")
+
+# class Student(Person):
+#      def show_roll(self):
+#         print("My roll number is 82")
+
+# s1=Student()
+# s1.show_name()
+# s1.show_roll()            
+          
+# class Person:
+#     def display(self):
+#         print("I am a person")
+
+
+# class Student(Person):
+#     def display(self):
+#         super().display()
+#         print("I am a student")
+
+
+# s1 = Student()
+# s1.display()
+
+class Number:
+    def __init__(self,value):
+        self.value = value
+
+    def __lt__(self, another):
+        return self.value==another.value  
+        
+n1=Number(10)
+n2=Number(10)
+print(n1<n2)
