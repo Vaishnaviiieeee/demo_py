@@ -25,9 +25,15 @@
 
 # print the unique numberin array where every other number is present twice without using arithmetic operators.
 
-arr = [1,1,2,3,3,4,5,5,4]
-unique = 0
-for num in arr:
-    unique ^= num
-print(f"The unique number is: {unique}")
+# arr = [1,1,2,3,3,4,5,5,4]
+# unique = 0
+# for num in arr:
+#     unique ^= num
+# print(f"The unique number is: {unique}")
 
+# Leetcode question 231: given an integer n , return truee if it is a power of two. Otherwise, return false. An integer n is a power of two, if there exists an integer x such that n == 2^x.
+n = int(input("Enter your number: "))
+if n > 0 and (n & (n - 1)) == 0:
+    print(f"{n} is a power of two.")
+else:
+    print(f"{n} is not a power of two.")
