@@ -8,14 +8,26 @@
 
 # Identify if number is power of two without using arithmetic operators
 
+# binary number of 2,4,8,12,24 is 10,100,1000,1100,11000 respectively.
+
+# binary number of 1,3,7,15,31 is 1,11,111,1111,11111 respectively. 
+
 # a = int(input("Enter your number: "))
 # if a > 0 and (a & (a - 1)) == 0:
 #     print(f"{a} is a power of two.")
 # else:
 #     print(f"{a} is not a power of two.")
 
-# binary number of 2,4,8,12,24 is 10,100,1000,1100,11000 respectively.
+# 
+# XOR is denoted by :  ^
+# a^ a = 0
+# a ^ 0 = a
 
-# binary number of 1,3,7,15,31 is 1,11,111,1111,11111 respectively. 
+# print the unique numberin array where every other number is present twice without using arithmetic operators.
 
+arr = [1,1,2,3,3,4,5,5,4]
+unique = 0
+for num in arr:
+    unique ^= num
+print(f"The unique number is: {unique}")
 
