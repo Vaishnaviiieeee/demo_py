@@ -39,8 +39,16 @@
 #     print(f"{n} is not a power of two.")
 
 # Leetcode question 136: given an non-empty array of integers, every element appears twice except for one. Find that single one without using arithmetic operators.
-arr = [4,2,3,3,2,7,9,7,5,1,9,5,1]
-unique = 0
-for num in arr:
-    unique ^= num
-print(f"The unique number is: {unique}")
+# arr = [4,2,3,3,2,7,9,7,5,1,9,5,1]
+# unique = 0
+# for num in arr:
+#     unique ^= num
+# print(f"The unique number is: {unique}")
+
+# Leetcode question 268: Given an array nums containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array without using arithmetic operators.
+nums = [0, 1, 2, 3, 4, 5, 7]
+n = len(nums)
+missing = n
+for i in range(n):
+    missing ^= i ^ nums[i]
+print(f"The missing number is : {missing}")
