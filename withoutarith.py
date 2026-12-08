@@ -32,8 +32,15 @@
 # print(f"The unique number is: {unique}")
 
 # Leetcode question 231: given an integer n , return truee if it is a power of two. Otherwise, return false. An integer n is a power of two, if there exists an integer x such that n == 2^x.
-n = int(input("Enter your number: "))
-if n > 0 and (n & (n - 1)) == 0:
-    print(f"{n} is a power of two.")
-else:
-    print(f"{n} is not a power of two.")
+# n = int(input("Enter your number: "))
+# if n > 0 and (n & (n - 1)) == 0:
+#     print(f"{n} is a power of two.")
+# else:
+#     print(f"{n} is not a power of two.")
+
+# Leetcode question 136: given an non-empty array of integers, every element appears twice except for one. Find that single one without using arithmetic operators.
+arr = [4,2,3,3,2,7,9,7,5,1,9,5,1]
+unique = 0
+for num in arr:
+    unique ^= num
+print(f"The unique number is: {unique}")
